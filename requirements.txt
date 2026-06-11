@@ -1,0 +1,20 @@
+# PDF text extraction
+pdfplumber>=0.10
+pytesseract
+# Pillow is not imported directly, but pytesseract/pdfplumber image handling
+# requires it at runtime
+Pillow
+
+# LLM providers (llm_api.py uses the openai>=1.0 client interface)
+openai>=1.0
+anthropic
+requests
+
+# Graph database
+neo4j
+
+# Regex engine with timeout support (used instead of stdlib re)
+regex
+
+# Progress bars
+tqdm

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets / local configuration
+.env
+api*.txt
+
+# Pipeline outputs, logs, and checkpoints
+output/
+output_*/
+data/
+output.json
+process.log
+*_checkpoint.json
+processing_summary.json
+problem_IOC_summary.json
+llm_output.json
+extracted_analysis.json
+analyzed_iocs.json
+final_regex.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
